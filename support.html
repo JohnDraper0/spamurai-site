@@ -3,130 +3,142 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Support: Spamurai</title>
-<meta name="description" content="Help for Spamurai: setup, blocking a number or a batch, undo, backup and contact.">
+<title>Support &mdash; Spamurai</title>
+<meta name="description" content="Help for Spamurai v1.1: 30-second setup, Call Blocking, Offline SMS Scam Filter, blocking batches up to 10M numbers, AirDrop backups, restore purchase, and contact.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="icon.png">
-<style>
-:root{
-  --ink:#111426; --ink2:#262248; --red:#E23642; --paper:#F6F2E9; --gold:#DEB25C;
-  --bg:var(--paper); --text:#1b1d33; --muted:#555874; --card:#fff; --line:#e3dccb; --accent:#c42632; --hero-text:#F6F2E9;
-}
-@media (prefers-color-scheme:dark){
-  :root{--bg:#0d0f1e; --text:#ece8dd; --muted:#a9abc2; --card:#181a30; --line:#2c2f4d; --accent:#ff5a66;}
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-.wrap{max-width:760px;margin:0 auto;padding:0 20px}
-h1,h2,h3{line-height:1.2;margin:0 0 .5em;letter-spacing:-.01em}
-h2{font-size:1.4rem;margin-top:1.8em}
-p,ul,ol{margin:0 0 1em}
-li{margin-bottom:.4em}
-a{color:var(--accent)}
-.hero{background:linear-gradient(160deg,var(--ink),var(--ink2));color:var(--hero-text);padding:36px 0 40px;border-bottom:4px solid var(--red)}
-.hero a.back{color:var(--gold);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;text-decoration:none}
-.hero h1{font-size:clamp(1.8rem,5vw,2.6rem);margin:.4em 0 0}
-main{padding:24px 0 40px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:0 0 1em}
-.card p:last-child,.card ul:last-child{margin-bottom:0}
-.muted{color:var(--muted)}
-code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.92em}
-footer{padding:36px 0 48px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
-footer a{margin-right:14px}
-</style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<header class="hero">
+<nav class="topbar" aria-label="Primary">
   <div class="wrap">
-    <a class="back" href="index.html">&larr; Spamurai</a>
-    <h1>Support</h1>
+    <a class="brand" href="index.html">
+      <img src="icon.png" alt="" width="28" height="28">
+      <span>Spamurai</span>
+    </a>
+    <div class="nav">
+      <a href="index.html">Home</a>
+      <a href="australia.html">Australia</a>
+      <a href="sms-scam-filter.html">SMS Filter</a>
+      <a href="compare.html">Compare</a>
+      <a href="guide.html">Guide</a>
+      <a href="support.html" aria-current="page">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero hero-compact">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Spamurai Help</p>
+      <h1>Support</h1>
+      <p class="lead">Setup steps, common questions, and direct developer support. Everything stays on your phone, so there is no account to reset or manage.</p>
+    </div>
   </div>
 </header>
+
 <main>
-<div class="wrap">
-<p>Spamurai is a private call blocker for iPhone. This page covers setup and the questions people ask most. Everything stays on your phone, so there is no account to manage.</p>
+<section class="tight">
+  <div class="wrap-narrow">
+    <h2>Set it up (about 30 seconds)</h2>
+    <div class="card">
+      <p><strong>1. Call Blocking &amp; Identification:</strong></p>
+      <ol>
+        <li>Open <strong>Spamurai</strong>.</li>
+        <li>Go to <strong>Settings &rarr; Apps &rarr; Phone &rarr; Call Blocking &amp; Identification</strong>.</li>
+        <li>Switch <strong>Spamurai</strong> on.</li>
+      </ol>
+      <p>iOS keeps call blockers off until you allow them. Until you do, Spamurai shows a red banner with a <strong>Turn it on</strong> button that opens that screen.</p>
+      <p><strong>2. Optional Offline SMS Scam Filter:</strong></p>
+      <ol>
+        <li>Go to <strong>Settings &rarr; Apps &rarr; Messages &rarr; Unknown &amp; Spam</strong> (or <strong>Text Message Filter</strong>).</li>
+        <li>Switch on <strong>Filter Unknown Senders</strong> and choose <strong>Spamurai</strong>.</li>
+      </ol>
+    </div>
 
-<h2>Set it up (about a minute)</h2>
-<div class="card">
-<ol>
-  <li>Open Spamurai.</li>
-  <li>Go to <strong>Settings &gt; Apps &gt; Phone &gt; Call Blocking &amp; Identification</strong>.</li>
-  <li>Switch <strong>Spamurai</strong> on.</li>
-</ol>
-<p>iOS (the iPhone's operating system) keeps call blockers off until you allow them. Until you do, the app shows a red banner with a <strong>Turn it on</strong> button that opens that screen.</p>
-</div>
+    <h2>Block a number or a whole batch (up to 10,000,000)</h2>
+    <div class="card">
+      <ol>
+        <li>In <strong>Phone &rarr; Recents</strong>, tap <strong>(i)</strong> next to the spam call.</li>
+        <li>Tap <strong>Share Contact</strong> and pick <strong>Spamurai</strong>.</li>
+        <li>Block just that number or widen to its batch (100, 10,000, 1,000,000, or 10,000,000 straight from the share sheet, or 1 to 7 trailing digits inside the app).</li>
+      </ol>
+      <p>You can also copy a number and tap <strong>Paste</strong> in Spamurai, swipe left on a saved rule and tap <strong>Widen</strong>, or run the <strong>Block a Number</strong> action in Shortcuts from your Home Screen or Action Button.</p>
+      <p class="muted">Very large lists (over 200,000 numbers) shared from Recents finish compiling automatically the next time you open Spamurai. If an older iPhone hits an iOS CallKit memory ceiling, Spamurai automatically steps down its adaptive cap (2,000,000 &rarr; 1,000,000 &rarr; 500,000) so blocking stays reliable.</p>
+    </div>
 
-<h2>Block a number</h2>
-<div class="card">
-<ol>
-  <li>A spam call comes in. In <strong>Phone &gt; Recents</strong>, tap the (i) next to the call.</li>
-  <li>Tap <strong>Share Contact</strong> and pick <strong>Spamurai</strong>.</li>
-  <li>Block just that number or its whole batch (100 to 10,000,000 numbers). Blocking is live within a few seconds.</li>
-</ol>
-<p>You can also copy and tap <strong>Paste</strong> in Spamurai, or use the <strong>Block a Number</strong> action in the Shortcuts app on your Home Screen or Action Button.</p>
-</div>
+    <h2>How the offline SMS scam filter works</h2>
+    <div class="card">
+      <ul>
+        <li>Runs 100% on your iPhone via Apple&rsquo;s <code>ILMessageFilterExtension</code> with zero network access.</li>
+        <li>Only texts from <strong>unknown senders</strong> are checked; contacts and ongoing conversations are never touched by iOS.</li>
+        <li><strong>Never block</strong> entries always win over blocked numbers, ranges, and content rules.</li>
+        <li>Catches blocked senders, Unicode homoglyph lookalikes, shortened or unofficial scam links paired with toll/tax/bank/parcel wording, &ldquo;Hi Mum, new number&rdquo; texts, and WhatsApp/Telegram task lures.</li>
+        <li>Legitimate bank OTPs/NetCodes and official tracking links (like <code>auspo.st</code>) stay in your inbox. Filtered messages go to <strong>Messages &rarr; Filters &rarr; Junk</strong> &mdash; never deleted.</li>
+      </ul>
+    </div>
 
-<h2>Block a whole batch</h2>
-<div class="card">
-<p>Spam callers often cycle through neighbouring numbers. A "batch" is a run of those neighbours.</p>
-<ol>
-  <li>Share the call or add the number as above.</li>
-  <li>Under <strong>Also catch</strong>, choose how many of its last digits to cover (1 to 7).</li>
-  <li>Check the count shown before you save. For example, the last 2 digits covers 100 numbers; 7 digits covers 10,000,000.</li>
-</ol>
-<p>You can also swipe left on a blocked number in the list and tap <strong>Widen</strong>. Spamurai also suggests a batch when several blocked numbers or narrow batches fall inside one rotating range.</p>
-<p class="muted">A batch can include numbers that belong to real people. Under <strong>Contacts and backups</strong>, multi-select contacts to add them to <strong>Never block</strong> before adding wide ranges.</p>
-</div>
+    <h2>Undo, edit, or label instead</h2>
+    <div class="card">
+      <ul>
+        <li>Right after adding a rule, tap <strong>Undo</strong> on the confirmation bar.</li>
+        <li>Tap any rule to edit its note or adjust how many trailing digits it covers.</li>
+        <li>Swipe left on a rule to <strong>Delete</strong>, <strong>Widen</strong>, or <strong>Label instead</strong> (rings normally, showing &ldquo;Likely spam&rdquo; or your own text).</li>
+        <li>Switch built-in regulator fake-number lists on or off under <strong>Built-in protection</strong>, where you can also choose any of the 12 supported dialing regions.</li>
+      </ul>
+    </div>
 
-<h2>Undo or change a block</h2>
-<div class="card">
-<ul>
-  <li>Right after you block a number, tap <strong>Undo</strong> on the confirmation.</li>
-  <li>Later, swipe left on the number in the list and tap <strong>Delete</strong>.</li>
-  <li>Not sure about a number? Swipe and choose <strong>Label instead</strong>. It will ring, but show "Likely spam" or your own words.</li>
-  <li>Want a built-in list off? Switch it off under <strong>Built-in protection</strong>.</li>
-</ul>
-</div>
+    <h2>Why does a blocked call still show in Recents?</h2>
+    <p>That is standard iOS behaviour. A blocked call never rings, but iOS still logs it in <strong>Phone &rarr; Recents</strong> marked <strong>Blocked</strong> so nothing is hidden from you. Call blocking apps cannot edit or clear the call log.</p>
 
-<h2>Why does a blocked call still show in Recents?</h2>
-<p>That is how iOS works. A blocked call does not ring, but iOS still logs it in <strong>Phone &gt; Recents</strong>, marked <strong>Blocked</strong>. Nothing is hidden from you. Spamurai does not control the call log and cannot remove those entries.</p>
+    <h2>Back up, restore, and share with family</h2>
+    <div class="card">
+      <ol>
+        <li>Open <strong>Contacts and backups</strong> and tap <strong>Save a backup file</strong>.</li>
+        <li>Save to Files or AirDrop it to a new iPhone or a family member.</li>
+        <li>On the receiving iPhone, open <strong>Contacts and backups &rarr; Open a backup file</strong> and choose <strong>Merge with my list</strong> (or Replace).</li>
+      </ol>
+      <p class="muted">You can also copy and paste plain-text number lists. There is no automatic cloud sync, so nothing ever leaves your control.</p>
+    </div>
 
-<h2>Back up, restore, and share with family</h2>
-<div class="card">
-<ol>
-  <li>In the app, open <strong>Contacts and backups</strong> and tap <strong>Save a backup file</strong>.</li>
-  <li>Save to Files or AirDrop it to a new iPhone or a family member.</li>
-  <li>On the receiving iPhone, open <strong>Contacts and backups</strong> &rarr; <strong>Open a backup file</strong> and choose <strong>Merge with my list</strong> (or Replace).</li>
-</ol>
-<p>There is no automatic cloud sync, so nothing ever leaves your control.</p>
-</div>
+    <h2>Free and full version</h2>
+    <div class="card">
+      <p>The download is free. The free version blocks 20 numbers and one range of up to 3 changing digits (1,000 numbers), includes the offline SMS scam filter, unlimited Labels and Never block entries, and ships with the built-in regulator fake-number lists (ACMA, Ofcom, NANPA).</p>
+      <p>The full version is a one-off unlock (<strong>A$4.99 in Australia</strong>, local App Store equivalent shown in-app) inside the app. It adds unlimited numbers, ranges up to 7 digits wide (10,000,000 numbers), the Lookalike spoof guard, and importing, merging, or pasting lists of any size. No subscription, no ads.</p>
+      <p>The free limit only stops you adding more. Nothing already on your list is ever removed, and it keeps blocking.</p>
+      <p><strong>New iPhone or reinstalled?</strong> Open <strong>+ &rarr; Unlock full version</strong> and tap <strong>Restore purchase</strong> using the same Apple Account. You are never charged again.</p>
+      <p><strong>Refunds</strong> are handled directly by Apple at <a href="https://reportaproblem.apple.com/" rel="noopener">reportaproblem.apple.com</a>.</p>
+    </div>
 
-<h2>Free and full version</h2>
-<div class="card">
-<p>The free version blocks 20 numbers and one range of up to 3 digits (1,000 numbers) and includes the built-in regulator fake-number lists. The full version is a one-off unlock (US$3.99 / &pound;3.99 / A$4.99) inside the app. It adds unlimited numbers and ranges up to 7 digits wide (10,000,000 numbers), the lookalike guard, and importing or pasting lists of any size.</p>
-<p>The free limit only stops you adding more. Nothing already on your list is removed, and it keeps blocking.</p>
-<p><strong>New phone, or reinstalled?</strong> Open the unlock screen and tap <strong>Restore purchase</strong>. Use the same Apple Account you bought it with. You are not charged again.</p>
-<p><strong>Refunds</strong> are handled by Apple at reportaproblem.apple.com.</p>
-</div>
+    <h2>What Spamurai cannot do</h2>
+    <ul>
+      <li>It does not stop every scam call or every scam text. It blocks the numbers and ranges you add, built-in fake-number lists, and known offline scam text patterns.</li>
+      <li>It cannot read your call log. Share callers from Recents with <strong>Share Contact &rarr; Spamurai</strong>.</li>
+      <li>It cannot block &ldquo;No Caller ID&rdquo; calls. Use iOS <strong>Silence Unknown Callers</strong> if you do not expect private-number callbacks.</li>
+      <li>The Lookalike guard labels spoofed lookalike calls (&ldquo;Possible spoof&rdquo;); it does not block them.</li>
+    </ul>
 
-<h2>What Spamurai cannot do</h2>
-<ul>
-  <li>It does not stop every scam call. It blocks the numbers and ranges you add, plus built-in fake-number lists.</li>
-  <li>It cannot read your call log. Share callers from Recents with Share Contact &rarr; Spamurai.</li>
-  <li>It cannot block "No Caller ID" calls. Use <strong>Silence Unknown Callers</strong> in iOS if you don't expect private-number callbacks.</li>
-  <li>The lookalike guard labels calls ("Possible spoof"). It does not block them.</li>
-</ul>
-
-<h2>Contact</h2>
-<p>Questions or problems: vanguardforge@mail.grokbot.com. Please do not send phone numbers you do not want to share. You do not need to include your block list to get help.</p>
-<p>Privacy: see the <a href="privacy.html">privacy policy</a>.</p>
-</div>
+    <h2>Contact</h2>
+    <p>Questions, bug reports, or feedback: <strong>vanguardforge@mail.grokbot.com</strong>. Please do not send personal phone numbers you do not want to share &mdash; you do not need to send your block list to get help.</p>
+    <p>Privacy details: read the <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</section>
 </main>
+
 <footer>
   <div class="wrap">
-    <p><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a><a href="guide.html">Stop spam calls: guide</a></p>
-    <p>iPhone and Siri are trademarks of Apple Inc.</p>
+    <div class="foot-nav">
+      <a href="index.html">Home</a>
+      <a href="australia.html">Australia</a>
+      <a href="sms-scam-filter.html">SMS Filter</a>
+      <a href="compare.html">Compare</a>
+      <a href="guide.html">Guide</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy policy</a>
+    </div>
+    <p>Spamurai is made by an independent developer in Australia. Contact: vanguardforge@mail.grokbot.com</p>
+    <p>iPhone, AirDrop, and Siri are trademarks of Apple Inc.</p>
   </div>
 </footer>
 </body>

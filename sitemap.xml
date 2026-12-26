@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://johndraper0.github.io/spamurai-site/australia.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://johndraper0.github.io/spamurai-site/compare.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://johndraper0.github.io/spamurai-site/guide.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://johndraper0.github.io/spamurai-site/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://johndraper0.github.io/spamurai-site/privacy.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://johndraper0.github.io/spamurai-site/sms-scam-filter.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://johndraper0.github.io/spamurai-site/support.html</loc>
+    <priority>0.6</priority>
+  </url>
+</urlset>

@@ -3,77 +3,111 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Block spam number ranges on iPhone</title>
-<meta name="description" content="A plain guide to stopping spam calls on an iPhone: what iOS does for free, what carriers block, and how to block a whole range of numbers.">
+<title>How to Stop Spam Calls &amp; Scam Texts on iPhone &mdash; Spamurai Guide</title>
+<meta name="description" content="A plain-English guide to stopping spam calls and scam SMS on iPhone: what telcos and iOS do for free, 30-second Spamurai v1.1 setup, batch blocking up to 10M numbers, and AirDrop backups.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="icon.png">
-<style>
-:root{
-  --ink:#111426; --ink2:#262248; --red:#E23642; --paper:#F6F2E9; --gold:#DEB25C;
-  --bg:var(--paper); --text:#1b1d33; --muted:#555874; --card:#fff; --line:#e3dccb; --accent:#c42632; --hero-text:#F6F2E9;
-}
-@media (prefers-color-scheme:dark){
-  :root{--bg:#0d0f1e; --text:#ece8dd; --muted:#a9abc2; --card:#181a30; --line:#2c2f4d; --accent:#ff5a66;}
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-.wrap{max-width:760px;margin:0 auto;padding:0 20px}
-h1,h2,h3{line-height:1.2;margin:0 0 .5em;letter-spacing:-.01em}
-h2{font-size:1.4rem;margin-top:1.8em}
-p,ul,ol{margin:0 0 1em}
-li{margin-bottom:.4em}
-a{color:var(--accent)}
-.hero{background:linear-gradient(160deg,var(--ink),var(--ink2));color:var(--hero-text);padding:36px 0 40px;border-bottom:4px solid var(--red)}
-.hero a.back{color:var(--gold);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;text-decoration:none}
-.hero h1{font-size:clamp(1.8rem,5vw,2.6rem);margin:.4em 0 0}
-main{padding:24px 0 40px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:0 0 1em}
-.card p:last-child,.card ul:last-child{margin-bottom:0}
-.muted{color:var(--muted)}
-code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.92em}
-footer{padding:36px 0 48px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
-footer a{margin-right:14px}
-</style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<header class="hero"><div class="wrap">
-    <a class="back" href="index.html">&larr; Spamurai</a>
-    <h1>How to stop spam calls on an iPhone</h1>
-</div></header>
-<main><div class="wrap">
-<p>A plain guide. Most of it is free and built into your iPhone. No app blocks every scam call, and this guide won't pretend otherwise.</p>
+<nav class="topbar" aria-label="Primary">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="icon.png" alt="" width="28" height="28">
+      <span>Spamurai</span>
+    </a>
+    <div class="nav">
+      <a href="index.html">Home</a>
+      <a href="australia.html">Australia</a>
+      <a href="sms-scam-filter.html">SMS Filter</a>
+      <a href="compare.html">Compare</a>
+      <a href="guide.html" aria-current="page">Guide</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+  </div>
+</nav>
 
-<h2>1. What your telco already does</h2>
-<div class="card"><p>Australian telcos must block many known scam calls before they reach you, under rules from the Australian Communications and Media Authority (ACMA, the phone regulator). What still rings is what got past them.</p></div>
+<header class="hero hero-compact">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Plain-English Setup &amp; Guide</p>
+      <h1>How to stop spam calls &amp; scam texts on an iPhone</h1>
+      <p class="lead">Most basics are free and already built into your iPhone. No app stops every scam call or text, and this guide will not pretend otherwise.</p>
+    </div>
+  </div>
+</header>
 
-<h2>2. Free: block one number</h2>
-<div class="card"><ol>
-<li>Open <b>Phone</b> &rarr; <b>Recents</b>.</li>
-<li>Tap the <b>(i)</b> next to the number.</li>
-<li>Scroll down and tap <b>Block this Caller</b>.</li></ol>
-<p class="muted">Works well for one number. Spam callers often switch to another number next time.</p></div>
+<main>
+<section class="tight">
+  <div class="wrap-narrow">
+    <h2>1. What your telco already does</h2>
+    <div class="card">
+      <p>In Australia, telcos must block many known scam calls before they reach you under rules from the Australian Communications and Media Authority (ACMA). Carriers in the US, UK, Canada, and New Zealand run similar network filters. What still rings is what slipped past them.</p>
+    </div>
 
-<h2>3. Free: Silence Unknown Callers</h2>
-<div class="card"><p><b>Settings</b> &rarr; <b>Apps</b> &rarr; <b>Phone</b> &rarr; <b>Silence Unknown Callers</b>. Anyone not in your contacts goes straight to voicemail.</p>
-<p class="muted">The catch: the doctor's surgery, the school, a courier or a tradie also go to voicemail.</p></div>
+    <h2>2. Free in iOS: block one number or silence unknown callers</h2>
+    <div class="card">
+      <p><strong>Block one caller:</strong> Open <strong>Phone &rarr; Recents</strong>, tap <strong>(i)</strong> next to the number, scroll down, and tap <strong>Block this Caller</strong>. Good for a single nuisance number, though scammers usually switch digits next time.</p>
+      <p><strong>Silence Unknown Callers:</strong> Go to <strong>Settings &rarr; Apps &rarr; Phone &rarr; Silence Unknown Callers</strong>. Anyone not in your Contacts goes straight to voicemail. The catch: your doctor, school, courier, or tradie will also go to voicemail.</p>
+    </div>
 
-<h2>4. Block a whole range of numbers</h2>
-<div class="card"><p>When the calls come from numbers that differ only in the last few digits (for example 02 9123 4501, 02 9123 4577, 02 9123 4590), you can block the whole batch instead of one at a time. That's what <a href="index.html">Spamurai</a> does:</p>
-<ol>
-<li>In <b>Phone</b> &rarr; <b>Recents</b>, tap <b>(i)</b> next to the spam call, tap <b>Share Contact</b>, and choose <b>Spamurai</b>.</li>
-<li>Choose how many of the last digits to catch. 2 digits = 100 numbers, 4 digits = 10,000, up to 7 digits = 10,000,000.</li>
-<li>Switch Spamurai on once in <b>Settings</b> &rarr; <b>Apps</b> &rarr; <b>Phone</b> &rarr; <b>Call Blocking &amp; Identification</b>.</li></ol>
-<p>Blocked calls never ring. Everyone else still gets through. Your list stays on your phone: no account, nothing sent anywhere.</p>
-<p class="muted">Keep ranges small. A wide range can also block a real business in it, so add anyone you need to <b>Never block</b> first. The app warns you when a range is large.</p></div>
+    <h2>3. Set up Spamurai v1.1 in 30 seconds</h2>
+    <div class="card">
+      <ol>
+        <li>Open <strong>Spamurai</strong> and pick your home country under <strong>Built-in protection</strong> (12 regions: Australia, US, UK, Canada, New Zealand, Ireland, Germany, France, Singapore, Japan, South Africa, India &mdash; plus any <code>+</code> international number).</li>
+        <li>Turn on call blocking: <strong>Settings &rarr; Apps &rarr; Phone &rarr; Call Blocking &amp; Identification &rarr; Spamurai</strong>. (Spamurai displays a red banner with a direct button until it is switched on.)</li>
+        <li>Turn on the offline SMS scam filter: <strong>Settings &rarr; Apps &rarr; Messages &rarr; Unknown &amp; Spam</strong> (or <strong>Text Message Filter</strong>) &rarr; select <strong>Spamurai</strong>.</li>
+      </ol>
+      <p class="muted">The built-in regulator fake-number lists (ACMA for Australia, Ofcom for UK, NANPA for US &amp; Canada) are free and match your selected region automatically.</p>
+    </div>
 
-<h2>5. Report scams</h2>
-<div class="card"><p>Report scam calls to Scamwatch (scamwatch.gov.au). It helps others get warned.</p></div>
-</div></main>
+    <h2>4. Block a whole rotating batch (up to 10,000,000 numbers)</h2>
+    <div class="card">
+      <p>When spam calls come from numbers that differ only in the last few digits (for example <code>02 9123 4501</code>, <code>02 9123 4577</code>, <code>02 9123 4590</code>), block the whole batch instead of chasing them one by one:</p>
+      <ol>
+        <li>In <strong>Phone &rarr; Recents</strong>, tap <strong>(i)</strong> next to the spam call, tap <strong>Share Contact</strong>, and pick <strong>Spamurai</strong>.</li>
+        <li>Choose whether to block just that number or widen to a batch (100, 10,000, 1,000,000, or 10,000,000 straight from the share sheet &mdash; or 1 to 7 trailing digits inside the app).</li>
+        <li>Check the exact number count before saving. Blocked calls never ring; everyone else still gets through.</li>
+      </ol>
+      <p class="muted">Keep ranges as tight as possible. A wide range can overlap a real business, so open <strong>Contacts and backups</strong> and multi-select important contacts into <strong>Never block</strong> first. Spamurai warns you before saving or accepting any range of 10,000+ numbers.</p>
+    </div>
+
+    <h2>5. Back up, copy/paste, or AirDrop your list to family</h2>
+    <div class="card">
+      <p>Because Spamurai uses no cloud account, you stay in charge of your list:</p>
+      <ul>
+        <li><strong>AirDrop or Files backup:</strong> Open <strong>Contacts and backups &rarr; Save a backup file</strong> to save to Files or AirDrop to a new iPhone or family member. On the other iPhone, open the file in Spamurai and choose <strong>Merge with my list</strong> (or Replace).</li>
+        <li><strong>Copy &amp; paste lists:</strong> Paste numbers directly in Spamurai using <strong>Paste</strong>, or trigger the <strong>Block a Number</strong> Shortcut from your Home Screen or Action Button.</li>
+      </ul>
+    </div>
+
+    <h2>6. Report scams</h2>
+    <div class="card">
+      <p>In Australia, report scam calls and texts to <a href="https://www.scamwatch.gov.au/" rel="noopener">Scamwatch (scamwatch.gov.au)</a>. Elsewhere, report to your national regulator (FTC/FCC in the US, Action Fraud/7726 in the UK, CAFC in Canada, CERT NZ in New Zealand). Reporting helps carriers shut down active scam campaigns.</p>
+    </div>
+
+    <div class="cta-row">
+      <a class="badge" href="https://apps.apple.com/app/spamurai-call-blocker/id6834672822"><span><small>Download on the</small>App Store</span></a>
+      <a class="btn-ghost" style="text-decoration:none" href="sms-scam-filter.html#sms-demo">Try the offline SMS checker</a>
+    </div>
+  </div>
+</section>
+</main>
+
 <footer>
   <div class="wrap">
-    <p><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a><a href="guide.html">Stop spam calls: guide</a></p>
-    <p>iPhone and Siri are trademarks of Apple Inc.</p>
+    <div class="foot-nav">
+      <a href="index.html">Home</a>
+      <a href="australia.html">Australia</a>
+      <a href="sms-scam-filter.html">SMS Filter</a>
+      <a href="compare.html">Compare</a>
+      <a href="guide.html">Guide</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy policy</a>
+    </div>
+    <p>Spamurai is made by an independent developer in Australia. Contact: vanguardforge@mail.grokbot.com</p>
+    <p>iPhone, AirDrop, and Siri are trademarks of Apple Inc.</p>
   </div>
 </footer>
 </body>

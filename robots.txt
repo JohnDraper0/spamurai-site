@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://johndraper0.github.io/spamurai-site/sitemap.xml

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare Spamurai vs Truecaller, Hiya, RoboKiller, Nomorobo, WideProtect &amp; Begone</title>
+<meta name="description" content="A fair, architectural comparison of Spamurai v1.1 against cloud subscription call blockers and offline CallKit apps: pricing, privacy, batch blocking up to 10M numbers, and offline SMS filtering.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav class="topbar" aria-label="Primary">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="icon.png" alt="" width="28" height="28">
+      <span>Spamurai</span>
+    </a>
+    <div class="nav">
+      <a href="index.html">Home</a>
+      <a href="australia.html">Australia</a>
+      <a href="sms-scam-filter.html">SMS Filter</a>
+      <a href="compare.html" aria-current="page">Compare</a>
+      <a href="guide.html">Guide</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero hero-compact">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Transparent Comparison</p>
+      <h1>Spamurai vs Truecaller, Hiya, RoboKiller, Nomorobo, WideProtect &amp; Begone</h1>
+      <p class="lead">Call blockers fall into two very different architectures: cloud-lookup subscriptions and on-device Apple CallKit tools. Here is the honest difference so you can pick the right tool for your phone.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap">
+    <h2>Side-by-side comparison</h2>
+    <p class="section-sub">Based on publicly documented iOS architectures and 2025&ndash;2026 App Store pricing (actual prices vary by country, currency, taxes, and promotions).</p>
+    <div class="table-wrap">
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th>App</th>
+            <th>Pricing Model</th>
+            <th>Account / Cloud Server</th>
+            <th>Contact / Call Data Model</th>
+            <th>Batch Range Blocking</th>
+            <th>Offline SMS Scam Filter</th>
+            <th>Backup &amp; Family Sharing</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="hi">
+            <td><strong>Spamurai v1.1</strong></td>
+            <td>Free + one-off unlock (A$4.99 AU / local equivalent)</td>
+            <td class="yes">No account, 100% on-device (12 regions + worldwide)</td>
+            <td class="yes">Zero upload; never sees calls</td>
+            <td class="yes">Up to 10M numbers (1&ndash;7 digits) in 1 CallKit extension + Recents share</td>
+            <td class="yes">Built-in offline (homoglyph, short-URL, AU/US/UK/CA/NZ rules)</td>
+            <td class="yes">Files / AirDrop export &amp; merge</td>
+          </tr>
+          <tr>
+            <td><strong>Truecaller</strong></td>
+            <td>Freemium (ads) + ~US$74.99/yr or ~A$14.99/mo Premium</td>
+            <td class="no">Mandatory account &amp; cloud directory</td>
+            <td class="no">Cloud lookup; historic contact-book crowdsourcing</td>
+            <td class="no">No wildcard batch engine</td>
+            <td class="no">Cloud / account-backed SMS sorting</td>
+            <td class="no">Cloud account / paid Family plan</td>
+          </tr>
+          <tr>
+            <td><strong>Hiya</strong></td>
+            <td>Freemium + ~US$24.99/yr Premium</td>
+            <td class="no">Cloud lookup; Call Screener US &amp; CA only</td>
+            <td class="no">Cloud reputation database</td>
+            <td class="no">No native wildcard range engine</td>
+            <td class="no">Basic cloud-backed spam labeling</td>
+            <td class="no">Account-based</td>
+          </tr>
+          <tr>
+            <td><strong>RoboKiller</strong></td>
+            <td>7-day trial + ~US$39.99/yr (US &amp; CA only)</td>
+            <td class="no">Account &amp; cloud Answer Bots</td>
+            <td class="no">Conditional call forwarding to external servers</td>
+            <td class="no">Limited prefix blocking; database-first</td>
+            <td class="no">Cloud SMS filter (paid)</td>
+            <td class="no">Paid Family plan</td>
+          </tr>
+          <tr>
+            <td><strong>Nomorobo</strong></td>
+            <td>Trial + ~US$19.99/yr Basic or ~US$59.99/yr Max (US only)</td>
+            <td class="no">Cloud robocall list; Max forwards calls to servers</td>
+            <td class="yes">No phonebook upload; server screening on Max</td>
+            <td class="no">Curated robocall blacklist, not custom ranges</td>
+            <td class="no">Included on paid subscription</td>
+            <td class="no">Paid Family plan</td>
+          </tr>
+          <tr>
+            <td><strong>WideProtect</strong></td>
+            <td>3-day trial + ~US$19.99/yr or ~US$44.99 lifetime</td>
+            <td class="yes">100% offline CallKit</td>
+            <td class="yes">No contact upload</td>
+            <td class="yes">Prefix ranges across dozens of separate CallKit extensions</td>
+            <td class="no">Requires a separate SMS app</td>
+            <td class="no">Basic export / paid Family lifetime</td>
+          </tr>
+          <tr>
+            <td><strong>Begone</strong></td>
+            <td>Free manual + Pro Pack IAP / Tip Jar</td>
+            <td class="yes">100% local CallKit</td>
+            <td class="yes">No contact upload</td>
+            <td class="yes">Wildcard rules (no Recents batching or Lookalike guard)</td>
+            <td class="no">None (strictly calls-only)</td>
+            <td class="yes">Config import / export</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap">
+    <h2>Two architectures &mdash; plus what native iOS already does</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Cloud blockers (Truecaller, Hiya, RoboKiller, Nomorobo)</h3>
+        <p>Cloud blockers maintain remote databases of reported numbers or use conditional call forwarding to run answer bots. Their strength is <strong>first-ring identification</strong> of well-known telemarketers before you have ever seen the number.</p>
+        <p class="muted">The trade-offs: recurring subscriptions (~US$20&ndash;$75/yr, or ~A$14.99/mo in Australia), accounts and external servers touching call metadata or audio, and regional restrictions (Nomorobo is US-only; RoboKiller and Hiya&rsquo;s Call Screener are US/Canada-only). Apple&rsquo;s built-in iOS Call Screening also covers basic unknown-caller screening for free.</p>
+      </div>
+      <div class="card">
+        <h3>On-device CallKit blockers (Spamurai, WideProtect, Begone)</h3>
+        <p>On-device blockers compile your rules directly into Apple&rsquo;s local Call Directory so iOS blocks matching calls silently before your phone rings &mdash; with zero servers and zero accounts. Even with iOS&rsquo;s built-in Call Screening, Apple still offers no wildcard range blocking, no neighbor-spoof flagging, and no regional offline SMS scam rules.</p>
+        <p class="muted">Where Spamurai stands apart from other offline CallKit apps: <strong>one clean CallKit extension</strong> (up to 10M numbers with automatic 2M &rarr; 1M &rarr; 500k adaptive fallback, not dozens of cluttered Settings toggles like WideProtect), <strong>built-in offline SMS scam filtering</strong> (Begone is calls-only; WideProtect splits SMS into a separate app), <strong>1-tap Recents Share Contact batching</strong>, a <strong>Lookalike spoof guard</strong>, and free <strong>ACMA / Ofcom / NANPA</strong> fake-number lists for one flat unlock.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap">
+    <h2>Which one should you choose?</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>When a cloud blocker fits you better</h3>
+        <ul>
+          <li>You want reverse lookup to identify unknown legitimate businesses calling you.</li>
+          <li>You want live AI call-screening or answer-bot audio on forwarded calls.</li>
+          <li>You prefer an automatically updated crowdsourced blocklist and don&rsquo;t mind a subscription or cloud account.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>When Spamurai fits you better</h3>
+        <ul>
+          <li>You keep getting hit by rotating neighbour numbers and want to shut down the whole run in seconds from Recents.</li>
+          <li>You want strict privacy: no account, no cloud server, no contact upload, and no analytics.</li>
+          <li>You want both call batch blocking and an offline SMS scam filter in one lightweight app &mdash; paid once (A$4.99 in Australia, local App Store equivalent worldwide), never subscribed.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="callout">
+      <p><strong>Remember:</strong> Neither cloud blockers nor offline CallKit blockers stop 100% of scam calls or texts. Spamurai is designed to give you fast, private, zero-subscription control over rotating call ranges and common SMS phishing patterns.</p>
+    </div>
+
+    <div class="cta-row">
+      <a class="badge" href="https://apps.apple.com/app/spamurai-call-blocker/id6834672822"><span><small>Download on the</small>App Store</span></a>
+      <a class="btn-ghost" style="text-decoration:none" href="sms-scam-filter.html#sms-demo">Try the offline SMS checker</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-nav">
+      <a href="index.html">Home</a>
+      <a href="australia.html">Australia</a>
+      <a href="sms-scam-filter.html">SMS Filter</a>
+      <a href="compare.html">Compare</a>
+      <a href="guide.html">Guide</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy policy</a>
+    </div>
+    <p>Spamurai is made by an independent developer in Australia. Contact: vanguardforge@mail.grokbot.com</p>
+    <p>iPhone, AirDrop, and Siri are trademarks of Apple Inc. Truecaller, Hiya, RoboKiller, Nomorobo, WideProtect, and Begone are trademarks of their respective owners.</p>
+  </div>
+</footer>
+</body>
+</html>

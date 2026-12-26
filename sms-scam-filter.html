@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offline SMS Scam Filter for iPhone &mdash; Spamurai</title>
+<meta name="description" content="How Spamurai v1.1 filters scam SMS offline on iPhone using Apple's ILMessageFilterExtension. Zero server access, homoglyph &amp; short-URL detection, and zero false positives on bank OTPs.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+<script src="sms-demo.js" defer></script>
+</head>
+<body>
+<nav class="topbar" aria-label="Primary">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="icon.png" alt="" width="28" height="28">
+      <span>Spamurai</span>
+    </a>
+    <div class="nav">
+      <a href="index.html">Home</a>
+      <a href="australia.html">Australia</a>
+      <a href="sms-scam-filter.html" aria-current="page">SMS Filter</a>
+      <a href="compare.html">Compare</a>
+      <a href="guide.html">Guide</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero hero-compact">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">100% On-Device iOS Message Filter</p>
+      <h1>Filter scam texts on iPhone without sending a single SMS to the cloud</h1>
+      <p class="lead">Spamurai v1.1 checks texts from unknown senders locally on your iPhone using Apple&rsquo;s <code>ILMessageFilterExtension</code> &mdash; with zero network URL, homoglyph defence, and strict protection for real OTPs and appointments.</p>
+      <div class="cta-row">
+        <a class="badge" href="https://apps.apple.com/app/spamurai-call-blocker/id6834672822"><span><small>Download on the</small>App Store</span></a>
+        <a class="btn-secondary" href="#sms-demo">Try the live local checker &darr;</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap">
+    <h2>How Apple&rsquo;s offline Message Filter protects your privacy</h2>
+    <p class="section-sub">Many SMS filter apps declare a server endpoint so iOS can forward your text messages to their cloud for classification. Spamurai deliberately configures <strong>no server URL</strong>.</p>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>1. Unknown senders only</h3>
+        <p class="muted">iOS never sends Spamurai messages from people in your Contacts, nor replies in conversations you have responded to. Only unsolicited texts from unknown senders are evaluated.</p>
+      </div>
+      <div class="card">
+        <h3>2. Sandboxed &amp; zero network</h3>
+        <p class="muted">Apple runs Spamurai&rsquo;s <code>ILMessageFilterExtension</code> in a strict offline sandbox. It reads your local rules read-only, returns <strong>Junk</strong> or <strong>Allow</strong>, and cannot phone home or store message bodies.</p>
+      </div>
+      <div class="card">
+        <h3>3. Never-block always wins</h3>
+        <p class="muted">Senders on your <strong>Never block</strong> list beat both blocked ranges and scam-wording checks. If you expect texts from a clinic, school, or courier number, add them once and they are always allowed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap">
+    <h2>Built for 2026 scam tricks &mdash; without blocking real life</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Homoglyph &amp; hidden-character defence</h3>
+        <p class="muted">Modern phishing kits swap ordinary Latin letters for lookalike Cyrillic or Greek characters (like <code>m&#1091;G&#1086;v</code> or <code>&#1040;TO</code>) or inject invisible zero-width spaces to slip past naive keyword filters. Spamurai normalizes text locally before checking rules.</p>
+      </div>
+      <div class="card">
+        <h3>Official-domain verification beats AI-polished smishing</h3>
+        <p class="muted">Generative AI has eliminated obvious spelling mistakes in 2026 phishing texts, and after Australia&rsquo;s July 2026 SMS Sender ID Register launched, scammers moved onto rotating <code>04xx</code> mobile numbers. Spamurai strips URLs before scanning wording, flags shorteners and unofficial domains, and checks every host against a strict regional official-domain allowlist across AU, US, UK, CA, and NZ.</p>
+      </div>
+      <div class="card">
+        <h3>Real bank OTPs &amp; doctors stay safe</h3>
+        <p class="muted">Genuine 2FA codes, CommBank NetCodes, Medicare appointment reminders, and ordinary delivery updates (like <code>auspo.st</code>) either carry no external link or link only to official domains &mdash; so Spamurai keeps them in your inbox.</p>
+      </div>
+      <div class="card">
+        <h3>Linkless &ldquo;Hi Mum&rdquo; &amp; task lures</h3>
+        <p class="muted">Not every scam needs a URL. Spamurai catches &ldquo;Hi Mum / Dad, this is my new number&rdquo; scripts and remote-task/crypto messages pushing you onto WhatsApp or Telegram.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sms-demo" class="tight">
+  <div class="wrap">
+    <h2>Interactive local SMS tester</h2>
+    <p class="section-sub">Test presets or paste any suspicious message below. Everything runs inside your browser with zero network requests.</p>
+    <div class="demo-box" data-sms-demo>
+      <noscript><p>Enable JavaScript to run the local browser demo.</p></noscript>
+    </div>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap-narrow">
+    <h2>30-second Messages setup on iPhone</h2>
+    <div class="card">
+      <ol>
+        <li>Install and open <strong>Spamurai</strong> on your iPhone (iOS 17 or later).</li>
+        <li>Open iPhone <strong>Settings &rarr; Apps &rarr; Messages &rarr; Unknown &amp; Spam</strong> (or <strong>Text Message Filter</strong>).</li>
+        <li>Switch on <strong>Filter Unknown Senders</strong> and select <strong>Spamurai</strong> under SMS Filtering.</li>
+      </ol>
+      <p class="muted">Filtered texts are filed quietly under Messages &rarr; Filters &rarr; Junk (never deleted without your say), so you can inspect them any time. No offline filter catches every scam text &mdash; if a new scam gets through, block the sender in Spamurai.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-nav">
+      <a href="index.html">Home</a>
+      <a href="australia.html">Australia</a>
+      <a href="sms-scam-filter.html">SMS Filter</a>
+      <a href="compare.html">Compare</a>
+      <a href="guide.html">Guide</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy policy</a>
+    </div>
+    <p>Spamurai is made by an independent developer in Australia. Contact: vanguardforge@mail.grokbot.com</p>
+    <p>iPhone, AirDrop, and Siri are trademarks of Apple Inc.</p>
+  </div>
+</footer>
+</body>
+</html>
